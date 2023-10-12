@@ -79,4 +79,23 @@ Let's add another line of code after that one:
 
 `drawRect()`, as you might guess, works similarly to `fillRect()` — but instead of filling the rectangle with color, it just draws the border of the rectangle. It requires one more parameter after the line color: `0.25` indicates the width of the line used to draw. (For values that aren't necessarily vertical or horizontal, Music-inators calculates them based on the inator's width.)
 
-At this point, if you save your file and open it in a browser, you'll see your inator's interface: a blue rectangle inside a black rectangle.
+Lastly, let's add some text:
+
+`this.drawText(50, 50, "Hello!", 25, "center", "normal", this.red);`
+
+As you might guess, this line draws some text on the screen. The parameters include: the location of the text (`50,50`), the text to draw (`"Hello!"`), the height of the text (`25`), how the text is justified (`"center"`), the style of the text (`"normal"`), and the color of the text (`"this.red"`).
+
+At this point, if you save your file and open it in a browser, you'll see your inator's interface: a blue rectangle and some red text inside a black rectangle.
+
+## Interaction
+
+So far, so good, but the point of Music-inators is to make interactive figures, so we need to be able to respond to user events like keypresses and mouse clicks. For that, we need to add code to the inator's Constructor, specifically as parameters to the `super()` call.
+
+Let's add some code to detect when the user clicks our blue rectangle. To do that, we need to create an event registry: a "to do" list for specific types of events. Add the following code immediately below the comment `// create event registry (...)`:
+
+    pointerdown: (e) => {
+        if (this.isEventPositionInRect(e, 10, 10, 80, 30)) {
+            alert("You clicked it!");
+        }
+    }
+
