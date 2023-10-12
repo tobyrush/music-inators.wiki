@@ -32,7 +32,7 @@ Next, add another line to the `<head>` section, referring to a separate JavaScri
 
     `<script src="js/noisemaker.js" defer></script>`
 
-To design your inator, create the `noisemaker.js` file; this process is described in 
+To design your inator, create the `noisemaker.js` file; this process is described in Creating a basic inator.
 
 
 
