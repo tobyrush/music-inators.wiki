@@ -73,3 +73,10 @@ Let's look at the different parts of this line:
 * `10, 10, 80, 30`: these parameters represent the location and size of the rectangle. The first two numbers are the location of the top left corner of the rectangle, and the second two represent the width and height of the rectangle, respectively. All inator coordinates and measurements are expressed as percentage of height and width of the inator, so it's important to think about the size of your inator. In this case, we've set the inator to be 500 pixels wide and 250 pixels tall, so horizontal units will be twice as large as vertical units.
 * `this.blue`: Music-inators provides a set of standard colors you can use; these colors are designed to provide good contrast and automatically adapt based on the dark mode setting of the user's web browser. If you prefer, you can use standard JavaScript hexadecimal color codes in the `'#RRGGBB'` format.
 
+Let's add another line of code after that one:
+
+`this.drawRect(0.5, 0.5, 99, 99, this.black, 0.25);`
+
+`drawRect()`, as you might guess, works similarly to `fillRect()` — but instead of filling the rectangle with color, it just draws the border of the rectangle. It requires one more parameter after the line color: `0.25` indicates the width of the line used to draw. (For values that aren't necessarily vertical or horizontal, Music-inators calculates them based on the inator's width.)
+
+At this point, if you save your file and open it in a browser, you'll see your inator's interface: a blue rectangle inside a black rectangle.
