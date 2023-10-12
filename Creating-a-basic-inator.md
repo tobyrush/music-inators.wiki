@@ -8,13 +8,13 @@ If you haven't already, copy the `js` and `font` folders to your site's root fol
 
     <html>
       <head>
-        <title>My Web Page</title>
+        <title>Click Counter</title>
         <script src="js/inator.js" defer></script>
         <script src="js/clickcounter.js" defer></script>
       </head>
       <body onload="initialize();">
-        <h1>Tryout this click counter:</h1>
-        <canvas id="clickcounter"></canvas>
+        <h1>Try out this click counter:</h1>
+        <canvas style="width: 500px; height: 250px" id="clickcounter"></canvas>
       </body>
     </html>
 
@@ -56,5 +56,20 @@ Then, replace the `InatorName` placeholder in the first and last lines with our 
 
 At this point, if you open your page in a web browser, it should load with no errors, but the inator will be blank, since we haven't added any code to create an interface. Let's do that next!
 
-## Drawing an interface
+## Drawing the interface
+
+The `draw()` function is responsible for creating the visual interface of your inator. While `draw()` is called when the page loads, it is also called whenever you need to refresh the interface. The template includes two lines of code at the beginning of this function:
+
+* `this.clear();` erases the canvas so it's ready for you to draw. It may seem inefficient to erase the whole canvas and start over every time you need to make a change, it is actually common practice and modern web browsers do it so quickly that the drawing is imperceptible.
+* `super.draw();` this line instructs the inator to update any controls, such as sliders, staves and keyboards.
+
+After these two lines, you can include code to draw your interface. Let's draw a solid blue rectangle that will become a button. Add this code below the comment `// draw interface`:
+
+`this.fillRect(10, 10, 80, 30, this.blue);`
+
+Let's look at the different parts of this line:
+
+* `this.fillRect()`: `fillRect()` is an inator method that draws a filled rectangle. Note that `this` always represents the current inator, so we have to call methods in the `this.methodName()` format for it to work.
+* `10, 10, 80, 30`: these parameters represent the location and size of the rectangle. The first two numbers are the location of the top left corner of the rectangle, and the second two represent the width and height of the rectangle, respectively. All inator coordinates and measurements are expressed as percentage of height and width of the inator, so it's important to think about the size of your inator. In this case, we've set the inator to be 500 pixels wide and 250 pixels tall, so horizontal units will be twice as large as vertical units.
+* `this.blue`: Music-inators provides a set of standard colors you can use; these colors are designed to provide good contrast and automatically adapt based on the dark mode setting of the user's web browser. If you prefer, you can use standard JavaScript hexadecimal color codes in the `'#RRGGBB'` format.
 
