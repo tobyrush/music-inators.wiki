@@ -99,3 +99,43 @@ Let's add some code to detect when the user clicks our blue rectangle. To do tha
         }
     }
 
+The `e` is the JavaScript `event` that gets passed to your code, which contains information about the event. In our case, we're responding to the `pointerdown` event, which happens when the user clicks on the inator. (In fact, `mousedown` catches this as well, but `pointer down` also covers when the user is on a tablet and _touches_ the inator, which `mousedown` doesn't catch.)
+
+Our code uses `this.isEventPositionInRect()`, which is a handy way to take an event (`e`) and determine if its location was inside a specific rectangle. To test this out, we call `alert()`, which causes a dialog box to pop up with some text. Try it — if you open the page in the browser, you can click on the blue rectangle and you should see our message. Note that if you click in the inator outside the box, the box should not appear.
+
+## Other initialization
+
+Our click counter isn't really counting anything, so let's fix that. Let's make a variable that keeps track of clicks. We'll put this in the constructor as well, after the call to `super()` but before the call to `this.draw()` that draws the interface for the first time. Add the following line immediately under the comment `// initialize variables & built-in widgets`:
+
+`this.numberOfClicks = 0;`
+
+This creates a variable, `numberOfClicks` that is attached to the inator and sets it to zero. Next, let's change our line in `this.draw()` to show this variable instead of our friendly greeting:
+
+`this.drawText(50, 50, this.numberOfClicks, 25, "center", "normal", this.red);`
+
+Lastly, delete the `alert()` call in our `pointerdown` event handler and replace it with the following line, which increments our variable:
+
+`this.numberOfClicks++;`
+
+If you try it out in the browser now, you'll see our "Hello!" replaced with "0", and if you click the box... nothing happens!
+
+Why? In fact, clicking does call our `pointerdown` handler, and the variable does get incremented... but the interface doesn't change because we haven't refreshed it! After the `this.numberOfClicks++;` line, add one more line:
+
+`this.draw();`
+
+This tells the web browser to refresh the interface after incrementing the variable. Run it now and see how high you can get that number! I'll wait...
+
+## Controls
+
+Inators provide a few specialized more complicated interface elements that you might find useful: a few different slider controls, a piano keyboard control, automatic staff notation, and a few buttons.
+
+To add these specialized elements, you need to add them in the Inator's constructor, rather than the `draw()` method. Let's add a keyboard control; add the following line under the line `this.numberOfClicks++;`:
+
+`this.addKeyboard(5, 60, 30, 20, 60, true, this.keyDown.bind(this));`
+
+In this line:
+
+* `5,60,30,20` are the location and size of the keyboard; just like `fillRect()`, it's x, y, width and height.
+* `60` is the pitch on the left end of the keyboard, given as a MIDI pitch value. (60 is middle C.)
+* `true` indicates that the keyboard should be enabled; if we passed `false` here, the keyboard would appear greyed out until `this.enableKeyboard()` was called.
+* `this.keyDown.bind(this)`
