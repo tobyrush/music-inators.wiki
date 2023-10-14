@@ -131,11 +131,11 @@ Inators provide a few specialized more complicated interface elements that you m
 
 To add these specialized elements, you need to add them in the Inator's constructor, rather than the `draw()` method. Let's add a keyboard control; add the following line under the line `this.numberOfClicks++;`:
 
-`this.addKeyboard(5, 60, 30, 20, 60, true, this.keyDown.bind(this));`
+`this.addKeyboard(5, 60, 30, 20, 60, true, this.keyDown);`
 
 In this line:
 
 * `5,60,30,20` are the location and size of the keyboard; just like `fillRect()`, it's x, y, width and height.
 * `60` is the pitch on the left end of the keyboard, given as a MIDI pitch value. (60 is middle C.)
 * `true` indicates that the keyboard should be enabled; if we passed `false` here, the keyboard would appear greyed out until `this.enableKeyboard()` was called.
-* `this.keyDown.bind(this)`
+* `this.keyDown`
