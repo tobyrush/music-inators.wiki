@@ -138,4 +138,4 @@ In this line:
 * `5,60,30,20` are the location and size of the keyboard; just like `fillRect()`, it's x, y, width and height.
 * `60` is the pitch on the left end of the keyboard, given as a MIDI pitch value. (60 is middle C.)
 * `true` indicates that the keyboard should be enabled; if we passed `false` here, the keyboard would appear greyed out until `this.enableKeyboard()` was called.
-* `this.keyDown`
+* `this.keyDown` is the function that will be called when a key on the keyboard is pressed. The function will be passed one value: the MIDI pitch value of the note that was pressed.
