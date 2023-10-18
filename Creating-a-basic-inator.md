@@ -87,6 +87,12 @@ As you might guess, this line draws some text on the screen. The parameters incl
 
 At this point, if you save your file and open it in a browser, you'll see your inator's interface: a blue rectangle and some red text inside a black rectangle.
 
+That is, unless you have your computer and/or browser set to dark mode, in which case you're likely wondering what's going on! As a means of promoting accessibility, Music-inators supports dark mode settings by default, so `this.white` appears dark and `this.black` appears white. It looks funky right now because the rest of our page isn't responsive to dark mode, so flip back over to HTML file and add this line to your `<head>` section:
+
+`<style>@media screen and (prefers-color-scheme: dark) { body { background-color: #333; color: #fff; } }</style>`
+
+Now if you're in dark mode and you refresh the page you'll see the inator matches the rest of the page, and updates automatically when you switch dark mode off.
+
 ## Interaction
 
 So far, so good, but the point of Music-inators is to make interactive figures, so we need to be able to respond to user events like keypresses and mouse clicks. For that, we need to add code to the inator's Constructor, specifically as parameters to the `super()` call.
@@ -139,3 +145,25 @@ In this line:
 * `60` is the pitch on the left end of the keyboard, given as a MIDI pitch value. (60 is middle C.)
 * `true` indicates that the keyboard should be enabled; if we passed `false` here, the keyboard would appear greyed out until `this.enableKeyboard()` was called.
 * `this.keyDown` is the function that will be called when a key on the keyboard is pressed. The function will be passed one value: the MIDI pitch value of the note that was pressed.
+
+So now we need to create the `keydown()` function that this line calls. Right now, our Inator has only two functions: `constructor()` and `draw()`, but it's easy to add another one. Add the following right above the `draw()` function:
+
+    keyDown(m) {
+        this.numberOfClicks=m;
+        this.draw();
+    }
+
+Now, if you save this and open the page in a browser, you'll see a keyboard has been added to our figure, and if you click on one of the keys, the number changes to show the MIDI value of the key you pressed. (Not the most useful application of these tools, I know, but you get the idea.)
+
+Let's add another more complex element: a staff. Under our `addKeyboard()` line in the constructor, add the following:
+
+`this.myStaff = this.addStaff(70,60,30,20,'treble');`
+
+`addStaff()` takes the usual first four parameters — x, y, width and height — and the fifth parameter is probably pretty obvious: the type of clef to use for the staff. But you might notice we're using this function a little differently; we're taking its return value and storing it in the variable `this.myStaff`. What's being stored is an index number that refers to this staff; you'll see how it becomes useful later.
+
+If you open the page now, you'll see our staff on the right side of our figure. If you're in dark mode, you might notice that the staff is drawn in black, not white... that's because white-on-black music notation is hard for most people to deal with. For inators that center on music notation, you might consider taking advantage of the fact that `this.clear()` takes an optional color parameter:
+
+`this.clear(this.notationBackgroundColor);`
+
+This will clear the canvas with `this.notationBackgroundColor`, a pale white color that provides a low contrast background for staves (which are drawn using `this.notationFigureColor`).
+
