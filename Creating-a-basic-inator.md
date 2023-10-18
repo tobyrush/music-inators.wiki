@@ -181,3 +181,13 @@ Go to our `keyDown()` function and change it to:
 Finally, add another line to the end of our `draw()` function:
 
 `this.addMIDINote(this.myStaff,5,this.currentNote,true,'quarter');`
+
+This is one of a few different ways to add a note to our staff. Let's look at the parameters:
+
+* `this.myStaff`: Here's where we use that index value: this parameter indicates which staff to add the note to, in case you have multiple staves in your inator.
+* `5`: This is the horizontal coordinate; it specifies how far from the left edge of the staff the note should appear. This value is measured in staff spaces, or the distance between two staff lines. For these horizontal measurements, think of these units as squares that fit between staff lines.
+* `this.currentNote`: this specifies the pitch of the note; `this.addMIDINote()` takes a MIDI pitch value, which in our case we've stored in the `this.currentNote` variable.
+* `true`: this parameter specifies whether or not to use sharps to notate chromatic notes; since this is set to `true`, the half step between C and D will be notated as C sharp; if this were set to `false`, it would be notated as D flat.
+* `'quarter'`: this specifies the type of note to notate; `'quarter'` obviously specifies a quarter note. There are quite a few possible values possible here, for example `'sixtyFourth'`, `'doubleWhole`, and `triangle`.
+
+If you refresh the web page now, the staff will still be blank (because if you pass `null` as a MIDI note value, it doesn't notate anything). But if you click on the piano keyboard, you should see the clef come to life with the note being played!
