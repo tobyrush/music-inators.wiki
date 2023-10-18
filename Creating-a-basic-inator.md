@@ -167,3 +167,17 @@ If you open the page now, you'll see our staff on the right side of our figure. 
 
 This will clear the canvas with `this.notationBackgroundColor`, a pale white color that provides a low contrast background for staves (which are drawn using `this.notationFigureColor`).
 
+Anyway, let's hook our staff up to the keyboard. After our call to `addStaff()`, add the following line to set up another variable:
+
+`this.currentNote = null;`
+
+Go to our `keyDown()` function and change it to:
+
+    keyDown(m) {
+        this.currentNote=m;
+        this.draw();
+    }
+
+Finally, add another line to the end of our `draw()` function:
+
+`this.addMIDINote(this.myStaff,5,this.currentNote,true,'quarter');`
