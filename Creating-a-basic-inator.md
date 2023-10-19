@@ -227,3 +227,65 @@ This last parameter specifies an option function to call when a key is released.
 
 While `keyUp()` does get passed the MIDI pitch value as well, we're going to ignore it here; for our example, we're only worrying about playing one note at a time, so `triggerRelease()` will just stop whichever note is playing.
 
+Try it out now... it's no Steinway, but your little computer keyboard should now be wired for sound!
+
+To sum things up, here are the complete files. First, your HTML file:
+
+    <html>
+        <head>
+            <title>Click Counter</title>
+            <script src="js/inator.js" defer></script>
+            <script src="js/clickcounter.js" defer></script>
+            <style>@media screen and (prefers-color-scheme: dark) { body { background-color: #333; color: #fff; } }</style>
+        </head>
+        <body onload="initialize();">
+            <h1>Try out this click counter:</h1>
+            <canvas style="width: 500px; height: 250px" id="clickcounter"></canvas>
+        </body>
+    </html>
+
+And then your Javascript file, `clickcounter.js`:
+
+    class ClickCounter extends Inator {
+        constructor(whichCanvas) {
+            super(whichCanvas, {
+                // create event registry (mouse events, keyboard events, etc.)
+                pointerdown: (e) => {
+                    if (this.isEventPositionInRect(e, 10, 10, 80, 30)) {
+                        this.numberOfClicks++;
+                        this.draw();
+                    }
+                }
+            });
+            // initialize variables & built-in widgets (keyboards, sliders, etc.)
+            this.numberOfClicks = 0;
+            this.addKeyboard(5,60,30,20,60,true,this.keyDown,this.keyUp);
+            this.myStaff = this.addStaff(65,60,25,20,'treble');
+            this.currentNote = null;
+            this.synth = new Tone.Synth().toDestination();
+            this.draw();
+        }
+    
+        keyDown(m) {
+            this.currentNote=m;
+            Tone.start();
+            this.synth.triggerAttack(this.midiToFreq(this.currentNote));
+            this.draw();
+        }
+    
+        keyUp() {
+            this.synth.triggerRelease();
+        }
+    
+        draw() {
+            this.clear();
+            super.draw();
+            // draw interface
+            this.fillRect(10, 10, 80, 30, this.blue);
+            this.drawRect(0.5, 0.5, 99, 99, this.black, 0.25);
+            this.drawText(50, 50, this.numberOfClicks, 25, "center", "normal", this.red);
+            this.addMIDINote(this.myStaff,7,this.currentNote,true,'quarter');
+        }
+    }
+    
+    window.inators.push(new ClickCounter(document.querySelector('#clickcounter')));
