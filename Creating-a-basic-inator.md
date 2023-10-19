@@ -174,7 +174,7 @@ Anyway, let's hook our staff up to the keyboard. After our call to `addStaff()`,
 Go to our `keyDown()` function and change it to:
 
     keyDown(m) {
-        this.currentNote=m;
+        this.currentNote = m;
         this.draw();
     }
 
@@ -191,3 +191,39 @@ This is one of a few different ways to add a note to our staff. Let's look at th
 * `'quarter'`: this specifies the type of note to notate; `'quarter'` obviously specifies a quarter note. There are quite a few possible values possible here, for example `'sixtyFourth'`, `'doubleWhole`, and `triangle`.
 
 If you refresh the web page now, the staff will still be blank (because if you pass `null` as a MIDI note value, it doesn't notate anything). But if you click on the piano keyboard, you should see the clef come to life with the note being played!
+
+## Audio
+
+Let's do one more pretty important thing for our example: make the piano keyboard actually play sounds. Rather than re-invent the wheel, Music-inators makes use of the excellent WebAudio wrapper library Tone.js. Of course, developers who are familiar with the WebAudio API can use those functions directly, but Tone.js provides a lot of helpful tools that make things easier.
+
+To get things started, let's create a synthesizer that our keyboard can control. Add this line to the constructor before our call to `this.draw()`:
+
+`this.synth = new Tone.Synth().toDestination();`
+
+In this line, `new Tone.Synth()` creates a new synthesizer object, and `toDestination()` connects the synthesizers outputs to the system audio destination (i.e., the user's computer speakers or headphones). This newly created object is assigned to the variable `this.synth`.
+
+Before any audio can be played, the audio system has to be initialized by calling `Tone.start()`. This initialization, however, has to be called as a result of an active user action, like a mouse click or a keypress. If you call `Tone.start()` from `<body onload=''>`, for example, it will result in an error and audio won't play. This is so that users aren't blasted with music by surprise!
+
+Fortunately, you can call `Tone.start()` multiple times, and calls after the first are simply ignored. So in our case it makes sense to call it when the user clicks on the keyboard. Let's add a few lines to our `keyDown()` function:
+
+    keyDown(m) {
+        this.currentNote = m;
+        Tone.start();
+        this.synth.triggerAttack(this.midiToFreq(this.currentNote));
+        this.draw();
+    }
+
+In addition to `Tone.start()`, we tell `this.synth` to start playing a note, and we use the built in `this.midiToFreq()` function to convert our MIDI pitch value into a frequency value suitable for sending to the synthesizer.
+
+You can try this now if you want, but if you think about it, we're going to have a problem: we're telling the synthesizer to start playing notes, but we're not saying anything about stopping the notes yet! For that, we need to go back to our `addKeyboard()` function and add another parameter:
+
+`this.addKeyboard(5,60,30,20,60,true,this.keyDown,this.keyUp);`
+
+This last parameter specifies an option function to call when a key is released. Below our `keyDown()` function, let's add a `keyUp()` function:
+
+    keyUp() {
+        this.synth.triggerRelease();
+    }
+
+While `keyUp()` does get passed the MIDI pitch value as well, we're going to ignore it here; for our example, we're only worrying about playing one note at a time, so `triggerRelease()` will just stop whichever note is playing.
+
