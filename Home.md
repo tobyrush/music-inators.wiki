@@ -2,9 +2,12 @@
 
 Music-inators is a JavaScript library that facilitates adding music-oriented interactive examples to any web page. In addition to general tools for interface design and interactivity, it provides tools specific to music, including staff notation, interactive keyboard diagrams, and methods to facilitate the use of WebAudio and WebMIDI.
 
-## Fundamentals
+## Getting Started
 * [Adding Music-inators to your page](https://github.com/tobyrush/music-inators/wiki/Adding-Music%E2%80%90inators-to-your-site)
 * [Creating a basic inator](https://github.com/tobyrush/music-inators/wiki/Creating-a-basic-inator)
+
+## Fundamentals
+* Inator structure
 * Coordinate systems
 * Presets
 * Power
