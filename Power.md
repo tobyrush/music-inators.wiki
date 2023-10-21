@@ -31,3 +31,6 @@ Using `this.autoPowerOn` will not allow the use of functions like `Tone.start()`
 
 Music-inators provides a Power Button control, which will indicate the current Inator Power setting and allow the user to turn it on or off.
 
+    this.addPowerButton(10,10);   // adds a power button near the upper left corner of the inator
+
+Because it is a custom control, `this.addPowerButton()` must be called in the inator's constructor.
