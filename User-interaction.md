@@ -8,4 +8,8 @@ For all other interactions, events such as mouse clicks and keypresses are manag
 
 ## Event handling
 
-User Events are handled by adding handlers to the Inator's event registry. 
+User Events are handled by adding handlers to the Inator's event registry. The event registry is defined in the local variable `eventRegistry` in the constructor, and should take the following form:
+
+    { eventName1: handlerFunction1, eventName2: handlerFunction2, ... eventNameN, handlerFunctionN }
+
+Handler functions are passed a single parameter: a javascript `event` object containing information about the event.
