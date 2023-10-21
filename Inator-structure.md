@@ -4,6 +4,7 @@ Inators exist as Javascript subclasses of the `Inator` class. It is recommended 
 
     class InatorName extends Inator {
         constructor(whichCanvas) {
+            var eventRegistry = { };
             super(whichCanvas, eventRegistry);
             this.draw();
         }
