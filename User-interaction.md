@@ -26,3 +26,7 @@ While there are separate `mouse` and `touch` events, it is recommended to use `p
 * Using `this.isEventPositionInRect()`, `this.isEventPositionInCircle()`, `this.isEventPositionInTriangle()` or `this.isEventPositionInQuadrilateral()`, which return a boolean value indicating whether or not the pointer event occurred within the boundaries of the shape described by the function's parameters.
 
 It is recommended that inators use only `pointer` events and `key` events to keep inators intuitive and accessible.
+
+## Scrolling
+
+Inators can use `this.enableMouseWheel()` to react to the user scrolling the mouse wheel, which is usually replicated on trackpads as scrolling with two fingers. It is recommended that this not be used for individual controls, but as an action that applies to the entire inator (for example, treating the inator as a viewport on a larger canvas).
