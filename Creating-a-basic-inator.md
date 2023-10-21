@@ -28,9 +28,10 @@ Open this file, which should contain the following code:
 
     class InatorName extends Inator {
         constructor(whichCanvas) {
-            super(whichCanvas, {
+            var eventRegistry = {
                 // create event registry (mouse events, keyboard events, etc.)
-            });
+            };
+            super(whichCanvas, eventRegistry);
             // initialize variables & built-in widgets (keyboards, sliders, etc.)
             this.draw();
         }
@@ -248,7 +249,7 @@ And then your Javascript file, `clickcounter.js`:
 
     class ClickCounter extends Inator {
         constructor(whichCanvas) {
-            super(whichCanvas, {
+            var eventRegistry = {
                 // create event registry (mouse events, keyboard events, etc.)
                 pointerdown: (e) => {
                     if (this.isEventPositionInRect(e, 10, 10, 80, 30)) {
@@ -256,7 +257,8 @@ And then your Javascript file, `clickcounter.js`:
                         this.draw();
                     }
                 }
-            });
+            };
+            super(whichCanvas, eventRegistry);
             // initialize variables & built-in widgets (keyboards, sliders, etc.)
             this.numberOfClicks = 0;
             this.addKeyboard(5,60,30,20,60,true,this.keyDown,this.keyUp);
