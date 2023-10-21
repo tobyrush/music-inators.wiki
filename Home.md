@@ -10,7 +10,7 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
 * [Inator structure](https://github.com/tobyrush/music-inators/wiki/Inator-structure)
 * [Coordinate systems](https://github.com/tobyrush/music-inators/wiki/Coordinate-systems)
 * [Presets](https://github.com/tobyrush/music-inators/wiki/Presets)
-* Power
+* [Power](https://github.com/tobyrush/music-inators/wiki/Power)
 * User Interaction
 * Audio
 * Accessibility
