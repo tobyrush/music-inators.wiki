@@ -1,5 +1,3 @@
-# User interaction
-
 Music-inators can respond to user interaction in two ways: through the use of prebuilt controls, and through event handling.
 
 Prebuilt controls such as buttons, keyboards and sliders have user interaction built in; functions are passed as parameters to respond to specific events like sliders being adjusted and keys being pressed.
