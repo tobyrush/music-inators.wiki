@@ -1,5 +1,3 @@
-# Inator structure
-
 Inators exist as Javascript subclasses of the `Inator` class. It is recommended to define each Inator in a separate file using the following structure, which is included this package as `_template-brief.js`:
 
     class InatorName extends Inator {
