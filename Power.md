@@ -1,5 +1,3 @@
-# Power
-
 Web pages can contain multiple Music-inators, each of which can feature audio, animation, and other elements that capture user attention and require processor resources.
 
 To promote good web citizenship, Music-inators include a built-in structure, Inator Power, which can be used to govern inators efficiently.
