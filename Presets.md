@@ -1,5 +1,3 @@
-# Presets
-
 Music-inators provides some predefined variables for convenience and to promote consistency.
 
 ## Colors
