@@ -1,5 +1,3 @@
-# Creating a basic inator
-
 To simplify organization, the code for a specific interactive figure or "inator" should be placed in a separate JavaScript file. In the example below, we'll build a simple inator called "clickcounter," which will be stored in a file called `clickcounter.js` that is stored in the `js` folder.
 
 ## Setting up the site
