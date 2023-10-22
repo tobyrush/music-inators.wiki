@@ -1,5 +1,3 @@
-# Adding Music-inators to your site
-
 To add Music-inators to your site, copy the `js` and `font` folders to your site's main directory. Then, to include an inator — an individual interactive figure — on your page, add the following code to the page's HTML:
 
 ## Connect to the main library
