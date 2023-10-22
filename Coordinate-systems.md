@@ -1,5 +1,3 @@
-# Coordinate systems
-
 In order to facilitate responsive web design, Music-inators use measurements for location and size that are relative to the size of the inator's canvas. In general:
 
 * Horizontal measurements, including X coordinates and object widths, are expressed as a percentage of the inator canvas' **width**.
