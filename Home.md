@@ -82,9 +82,9 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
     * plotFunction()
 ### Sound & Audio
 * Sound
-    * addSoundButton()
-    * sound()
-    * setSound()
+    * [addSoundButton()](https://github.com/tobyrush/music-inators/wiki/addSoundButton())
+    * [sound()](https://github.com/tobyrush/music-inators/wiki/sound())
+    * [setSound()](https://github.com/tobyrush/music-inators/wiki/setSound())
 * Synths
     * addSynth()
     * playNote()
@@ -109,7 +109,7 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
     * midiToStaffNote()
 ### Other
 * Power
-    * addPowerButton()
+    * [addPowerButton()](https://github.com/tobyrush/music-inators/wiki/addPowerButton())
     * power()
     * setPower()
     * autoPowerOn
