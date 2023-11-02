@@ -19,21 +19,121 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
 ### Controls
 * Sliders
     * [addSlider()](https://github.com/tobyrush/music-inators/wiki/addSlider())
-    * setSlider()
-    * disableSlider()
-    * enableSlider()
-    * addSmallSlider()
-    * setSmallSlider()
-    * disableSmallSlider()
-    * enableSmallSlider()
-* Buttons
+    * [setSlider()](https://github.com/tobyrush/music-inators/wiki/setSlider())
+    * [disableSlider()](https://github.com/tobyrush/music-inators/wiki/disableSlider())
+    * [enableSlider()](https://github.com/tobyrush/music-inators/wiki/enableSlider())
+    * [addSmallSlider()](https://github.com/tobyrush/music-inators/wiki/addSmallSlider())
+    * [setSmallSlider()](https://github.com/tobyrush/music-inators/wiki/setSmallSlider())
+    * [disableSmallSlider()](https://github.com/tobyrush/music-inators/wiki/disableSmallSlider())
+    * [enableSmallSlider()](https://github.com/tobyrush/music-inators/wiki/enableSmallSlider())
 * Keyboards
+    * addKeyboard()
+    * disableKeyboard()
+    * enableKeyboard()
+    * pressKeyboardKey()
+    * releaseKeyboardKey()
+    * fillKeyboardKey()
+    * clearKeyboardKey()
+    * markKeyboardKey()
+    * unmarkKeyboardKey()
 * Staves
+    * addStaff()
+    * addNote()
+    * addMIDINote()
+    * addStaffNote()
+    * addDots()
+    * addAccidental()
+    * addStem()
+    * addNotehead()
+    * getXFromStaffX()
+    * getYFromStaffY()
+    * getStaffXFromX()
+    * getStaffYFromY()
+    * setClef()
+    * setKey()
+    * setStaffColor()
+    * showStaff()
+    * hideStaff()
 ### Drawing
 * Shapes
+    * drawLine()
+    * drawRect()
+    * fillRect()
+    * drawSquare()
+    * fillSquare()
+    * drawRoundRect()
+    * fillRoundRect()
+    * drawRoundSquare()
+    * fillRoundSquare()
+    * drawCircle()
+    * fillCircle()
+    * drawShape()
+    * fillShape()
+    * drawBezierShape()
+    * fillBezierShape()
+    * drawArc()
+    * fillArc()
+    * clear()
 * Text & Braille Characters
+    * drawText()
+    * getTextWidth()
+    * drawBraille()
 * Waveform Diagrams
-### Other
+    * plotFunction()
+### Sound & Audio
+* Sound
+    * addSoundButton()
+    * sound()
+    * setSound()
+* Synths
+    * addSynth()
+    * playNote()
+    * stopNote()
+    * getSynthVolume()
+    * setSynthVolume()
+* Audio Players
+    * addPlayer()
+    * startPlayback()
+    * loopPlayback()
+    * stopPlayback()
+    * getPlayerVolume()
+    * setPlayerVolume()
 * MIDI
+    * intializeMIDI()
+* Utilities
+    * midiToAccidental()
+    * midiToDiatonicPitchClass()
+    * midiToFreq()
+    * midiToNoteName()
+    * midiToNoteOctave()
+    * midiToStaffNote()
+### Other
+* Power
+    * addPowerButton()
+    * power()
+    * setPower()
+    * autoPowerOn
 * Geometry
-
+    * getEventPosition()
+    * isEventPositionInRect()
+    * isEventPositionInCircle()
+    * isEventPositionInTriangle()
+    * isEventPositionInQuadrilateral()
+    * x()
+    * y()
+    * unX()
+    * unY()
+    * scaleXToY()
+    * scaleYToX()
+    * width()
+    * height()
+    * distance()
+* Utilities
+    * myCanvas
+    * myDocument
+    * myWindow
+    * darkMode
+    * getParam()
+    * setAriaStatus()
+    * setAriaLabel()
+    * enableMouseWheel()
