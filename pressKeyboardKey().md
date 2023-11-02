@@ -6,9 +6,7 @@
 
 `keyboardIndex` (number) The index of the keyboard on which to press a key, as returned by `addKeyboard()`.
 
-`midiNote` (ph units) The location of the top edge of the slider.
-
-`width` (number) The MIDI value of the note to be pressed.
+`midiNote` (number) The MIDI value of the note to be pressed.
 
 ### Return value
 
