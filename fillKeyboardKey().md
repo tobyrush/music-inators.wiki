@@ -4,7 +4,7 @@
 
 ### Parameters
 
-`keyboardIndex` (number) The index of the keyboard on the key is to be filled, as returned by `addKeyboard()`.
+`keyboardIndex` (number) The index of the keyboard on the key to be filled, as returned by `addKeyboard()`.
 
 `midiNote` (number) The MIDI value of the key to be filled.
 
