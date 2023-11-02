@@ -69,4 +69,6 @@ The `initializeMIDI()` function, when placed in the constructor, can be used to 
     noteOff(midiVal) {
         this.stopNote(this.mySynth, this.midiToFreq(midiVal));
     }
-        
+    
+
+MIDI functionality is only available in browsers which support WebMIDI; in browsers like Safari which do not support Web MIDI, `initializeMIDI()` returns `false` and otherwise has no effect.
