@@ -1,5 +1,3 @@
-Sliders allow the user to select from a range of values by moving a knob along a path, similar to faders on audio mixers.
-## addSlider
 ### Syntax
     sliderIndex = this.addSlider(left, top, width, height, initialValue, enabled, callbackFunction);
 ### Parameters
