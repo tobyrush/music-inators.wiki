@@ -15,5 +15,3 @@ This function does not return a value.
 ### Description
 
 Power buttons control the built-in power setting of the inator, and will change appearance to reflect the current power setting if it is changed programmatically.
-
-For a comprehensive description of Inator power, see "Power" in the "Initialization" section below.
