@@ -18,6 +18,7 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
 ## Methods
 ### Controls
 * Sliders
+    * [addSlider()](https://github.com/tobyrush/music-inators/wiki/addSlider())
 * Buttons
 * Keyboards
 * Staves
