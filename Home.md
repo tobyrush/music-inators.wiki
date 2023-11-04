@@ -76,7 +76,7 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
     * clear()
 * Text & Braille Characters
     * [drawText()](https://github.com/tobyrush/music-inators/wiki/drawText())
-    * getTextWidth()
+    * [getTextWidth()](https://github.com/tobyrush/music-inators/wiki/getTextWidth())
     * [drawBraille()](https://github.com/tobyrush/music-inators/wiki/drawBraille())
 * Waveform Diagrams
     * [plotFunction()](https://github.com/tobyrush/music-inators/wiki/plotFunction())
@@ -114,26 +114,26 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
     * [setPower()](https://github.com/tobyrush/music-inators/wiki/setPower())
     * [autoPowerOn](https://github.com/tobyrush/music-inators/wiki/autoPowerOn)
 * Geometry
-    * getEventPosition()
+    * [getEventPosition()](https://github.com/tobyrush/music-inators/wiki/getEventPosition())
     * [isEventPositionInRect()](https://github.com/tobyrush/music-inators/wiki/isEventPositionInRect())
     * [isEventPositionInCircle()](https://github.com/tobyrush/music-inators/wiki/isEventPositionInCircle())
     * [isEventPositionInTriangle()](https://github.com/tobyrush/music-inators/wiki/isEventPositionInTriangle())
     * [isEventPositionInQuadrilateral()](https://github.com/tobyrush/music-inators/wiki/isEventPositionInQuadrilateral())
-    * x()
-    * y()
-    * unX()
-    * unY()
-    * scaleXToY()
-    * scaleYToX()
-    * width()
-    * height()
-    * distance()
+    * [x()](https://github.com/tobyrush/music-inators/wiki/x())
+    * [y()](https://github.com/tobyrush/music-inators/wiki/y())
+    * [unx()](https://github.com/tobyrush/music-inators/wiki/unx())
+    * [uny()](https://github.com/tobyrush/music-inators/wiki/uny())
+    * [scaleXToY()](https://github.com/tobyrush/music-inators/wiki/scaleXToY())
+    * [scaleYToX()](https://github.com/tobyrush/music-inators/wiki/scaleYToX())
+    * [width()](https://github.com/tobyrush/music-inators/wiki/width())
+    * [height()](https://github.com/tobyrush/music-inators/wiki/height())
+    * [distance()](https://github.com/tobyrush/music-inators/wiki/distance())
 * Utilities
-    * myCanvas
-    * myDocument
-    * myWindow
-    * darkMode
-    * getParam()
-    * setAriaStatus()
-    * setAriaLabel()
-    * enableMouseWheel()
+    * [myCanvas](https://github.com/tobyrush/music-inators/wiki/myCanvas)
+    * [myDocument](https://github.com/tobyrush/music-inators/wiki/myDocument)
+    * [myWindow](https://github.com/tobyrush/music-inators/wiki/myWindow)
+    * [darkMode](https://github.com/tobyrush/music-inators/wiki/darkMode)
+    * [getParam()](https://github.com/tobyrush/music-inators/wiki/getParam())
+    * [setAriaStatus()](https://github.com/tobyrush/music-inators/wiki/setAriaStatus())
+    * [setAriaLabel()](https://github.com/tobyrush/music-inators/wiki/setAriaLabel())
+    * [enableMouseWheel()](https://github.com/tobyrush/music-inators/wiki/enableMouseWheel())
