@@ -15,7 +15,7 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
 * [Audio](https://github.com/tobyrush/music-inators/wiki/Audio)
 * [Accessibility](https://github.com/tobyrush/music-inators/wiki/Accessibility)
 
-## Methods
+## Methods & Properties
 ### Controls
 * Sliders
     * [addSlider()](https://github.com/tobyrush/music-inators/wiki/addSlider())
@@ -110,9 +110,9 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
 ### Other
 * Power
     * [addPowerButton()](https://github.com/tobyrush/music-inators/wiki/addPowerButton())
-    * power()
-    * setPower()
-    * autoPowerOn
+    * [power()](https://github.com/tobyrush/music-inators/wiki/power())
+    * [setPower()](https://github.com/tobyrush/music-inators/wiki/setPower())
+    * [autoPowerOn](https://github.com/tobyrush/music-inators/wiki/autoPowerOn)
 * Geometry
     * getEventPosition()
     * isEventPositionInRect()
