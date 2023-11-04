@@ -99,7 +99,7 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
     * [getPlayerVolume()](https://github.com/tobyrush/music-inators/wiki/getPlayerVolume())
     * [setPlayerVolume()](https://github.com/tobyrush/music-inators/wiki/setPlayerVolume())
 * MIDI
-    * intializeMIDI()
+    * [intializeMIDI()](https://github.com/tobyrush/music-inators/wiki/intializeMIDI())
 * Utilities
     * [midiToAccidental()](https://github.com/tobyrush/music-inators/wiki/midiToAccidental())
     * [midiToDiatonicPitchClass()](https://github.com/tobyrush/music-inators/wiki/midiToDiatonicPitchClass())
