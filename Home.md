@@ -101,11 +101,11 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
 * MIDI
     * intializeMIDI()
 * Utilities
-    * midiToAccidental()
-    * midiToDiatonicPitchClass()
-    * midiToFreq()
-    * midiToNoteName()
-    * midiToNoteOctave()
+    * [midiToAccidental()](https://github.com/tobyrush/music-inators/wiki/midiToAccidental())
+    * [midiToDiatonicPitchClass()](https://github.com/tobyrush/music-inators/wiki/midiToDiatonicPitchClass())
+    * [midiToFreq()](https://github.com/tobyrush/music-inators/wiki/midiToFreq())
+    * [midiToNoteName()](https://github.com/tobyrush/music-inators/wiki/midiToNoteName())
+    * [midiToNoteOctave()](https://github.com/tobyrush/music-inators/wiki/midiToNoteOctave())
     * [midiToStaffNote()](https://github.com/tobyrush/music-inators/wiki/midiToStaffNote())
 ### Other
 * Power
