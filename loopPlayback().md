@@ -1,6 +1,6 @@
 ### Syntax
 
-    this.looplayback(playerNum, [startTime], [endTime]);
+    this.loopPlayback(playerNum, [startTime], [endTime]);
 
 ### Parameters
 
