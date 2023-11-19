@@ -39,6 +39,7 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
 * Staves
     * [addStaff()](https://github.com/tobyrush/music-inators/wiki/addStaff())
     * [addNote()](https://github.com/tobyrush/music-inators/wiki/addNote())
+    * [addChord()](https://github.com/tobyrush/music-inators/wiki/addChord())
     * [addMIDINote()](https://github.com/tobyrush/music-inators/wiki/addMIDINote())
     * [addStaffNote()](https://github.com/tobyrush/music-inators/wiki/addStaffNote())
     * [addDots()](https://github.com/tobyrush/music-inators/wiki/addDots())
