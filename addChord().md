@@ -8,7 +8,10 @@
 
 `staffX` (number) The horizontal position on the staff where the center of the note will be placed, measured from the left edge of the staff in units equal to the distance between two adjacent staff lines.
 
-`notes` (object) An array of notes which make up the chord. Each item in the `notes` array is a three-item array in the following format: `[pitch, accidental, color]`. In this array, `pitch` is an integer representing a position on the staff where `0` is the center line, negative values are lower pitches and positive values are higher pitches; `accidental` is a string describing an accidental, where supported values are `'flat'`, `'doubleFlat'`, `'natural'`, `'sharp'`, `'natural'`, and an empty string, indicating no accidental; and `color` is a string representing the color of the note and any associated accidentals or dots.
+`notes` (object) An array of notes which make up the chord. Each item in the `notes` array is a three-item array in the following format: `[pitch, accidental, color]`. In this array:
+* `pitch` is an integer representing a position on the staff where `0` is the center line, negative values are lower pitches and positive values are higher pitches;
+* `accidental` is a string describing an accidental, where supported values are `'flat'`, `'doubleFlat'`, `'natural'`, `'sharp'`, `'natural'`, and an empty string, indicating no accidental; and
+* `color` is a string representing the color of the note and any associated accidentals or dots.
 
 `noteType` (string) The type of note to place. Supported values are `'doubleWhole'`, `'doubleWholeSquare'`, `'whole'`, `'half'`, `'halfStemless'`, `'quarter'`, `'quarterStemless'`, `'eighth'`, `'sixteenth'`, `'thirtySecond'`, `'sixtyFourth'`, `'oneHundredTwentyEighth'`, `'x'`, `'xStemless'`, `'triangle'` and `'triangleStemless'`.
 
