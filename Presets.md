@@ -62,4 +62,6 @@ Music-inators includes the Bravura font for drawing music notation symbols. The 
     this.sharpSymbol          // returns '\ue262'
     this.doubleSharpSymbol    // returns '\ue263'
     this.doubleFlatSymbol     // returns '\ue264'
+    this.tripleSharpSymbol    // returns '\ue265'
+    this.tripleFlatSymbol     // returns '\ue266'
 
