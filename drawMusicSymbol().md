@@ -16,7 +16,7 @@
 
 ### Return value
 
-This function does not provide a return value.
+This function does not return a value.
 
 ### Description
 
