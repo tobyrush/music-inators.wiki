@@ -1,6 +1,6 @@
 ### Syntax
 
-    width = this.drawMusicSymbol(x, y, symbol, size, align, [color]);
+    this.drawMusicSymbol(x, y, symbol, size, align, [color]);
 
 ### Parameters
 
