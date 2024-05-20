@@ -22,7 +22,9 @@ This function does not return a value.
 
 Draws the music symbol `symbol` at (`x`,`y`) with height `height`. An optional parameters allows specification of color.
 
-The parameter can be any of the following:
+The origin point described by `x` and `y` can vary from character to character. For accidentals, the origin point corresponds to the horizontal location where a staff line would intersect with the symbol.
+
+The `symbol` parameter can be any of the following:
 
   'flat'            a flat accidental symbol
   'natural'         a natural accidental symbol
