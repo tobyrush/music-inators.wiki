@@ -26,10 +26,10 @@ The origin point described by `x` and `y` can vary from character to character. 
 
 The `symbol` parameter can be any of the following:
 
-  'flat'            a flat accidental symbol
-  'natural'         a natural accidental symbol
-  'sharp'           a sharp accidental symbol
-  'doubleSharp'     a double sharp accidental symbol
-  'doubleFlat'      a double flat accidental symbol
-  'tripleSharp'     a triple sharp accidental symbol
-  'tripleFlat'      a triple flat accidental symbol
+    'flat'            a flat accidental symbol
+    'natural'         a natural accidental symbol
+    'sharp'           a sharp accidental symbol
+    'doubleSharp'     a double sharp accidental symbol
+    'doubleFlat'      a double flat accidental symbol
+    'tripleSharp'     a triple sharp accidental symbol
+    'tripleFlat'      a triple flat accidental symbol
