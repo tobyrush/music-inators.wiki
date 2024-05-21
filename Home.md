@@ -93,6 +93,7 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
 * Synths
     * [addSynth()](https://github.com/tobyrush/music-inators/wiki/addSynth())
     * [playNote()](https://github.com/tobyrush/music-inators/wiki/playNote())
+    * [scheduleNote()](https://github.com/tobyrush/music-inators/wiki/scheduleNote())
     * [stopNote()](https://github.com/tobyrush/music-inators/wiki/stopNote())
     * [getSynthVolume()](https://github.com/tobyrush/music-inators/wiki/getSynthVolume())
     * [setSynthVolume()](https://github.com/tobyrush/music-inators/wiki/setSynthVolume())
