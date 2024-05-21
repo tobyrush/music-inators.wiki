@@ -8,7 +8,7 @@
 
 ### Return value
 
-`staffHeight` (vh) The height of the staff indicated, given as a percentage of inator height.
+`staffHeight` (ph units) The height of the staff indicated, given as a percentage of inator height.
 
 ### Description
 
