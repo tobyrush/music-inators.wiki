@@ -4,7 +4,7 @@
 
 ### Parameters
 
-`noteType` (string) The type of note in question. Possible values are `doubleWhole`, `doubleWholeSquare`, `eighth`, `half`, `halfStemless`, `oneHundredTwentyEighth`, `quarter`, `quarterStemless`, `sixteenth`, `sixtyFourth`, `thirtySecond`, `triangle`, `triangleStemless`, `whole`, `x`, and `xstemless`.
+`noteType` (string) The type of note in question. Possible values are `doubleWhole`, `doubleWholeSquare`, `eighth`, `half`, `halfStemless`, `oneHundredTwentyEighth`, `quarter`, `quarterStemless`, `sixteenth`, `sixtyFourth`, `thirtySecond`, `triangle`, `triangleStemless`, `whole`, `x`, and `xStemless`.
 
 ### Return value
 
@@ -12,4 +12,4 @@
 
 ### Description
 
-Returns the type of notehead used to create the given note.
+Returns the type of notehead used to create the type of note given by `noteType`.
