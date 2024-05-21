@@ -50,6 +50,7 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
     * [getYFromStaffY()](https://github.com/tobyrush/music-inators/wiki/getYFromStaffY())
     * [getStaffXFromX()](https://github.com/tobyrush/music-inators/wiki/getStaffXFromX())
     * [getStaffYFromY()](https://github.com/tobyrush/music-inators/wiki/getStaffYFromY())
+    * [getStaffHeight()](https://github.com/tobyrush/music-inators/wiki/getStaffHeight())
     * [setClef()](https://github.com/tobyrush/music-inators/wiki/setClef())
     * [setKey()](https://github.com/tobyrush/music-inators/wiki/setKey())
     * [setStaffColor()](https://github.com/tobyrush/music-inators/wiki/setStaffColor())
