@@ -77,7 +77,7 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
     * [fillBezierShape()](https://github.com/tobyrush/music-inators/wiki/fillBezierShape())
     * [drawArc()](https://github.com/tobyrush/music-inators/wiki/drawArc())
     * [fillArc()](https://github.com/tobyrush/music-inators/wiki/fillArc())
-    * clear()
+    * [clear()](https://github.com/tobyrush/music-inators/wiki/clear())
 * Text, Music & Braille Characters
     * [drawText()](https://github.com/tobyrush/music-inators/wiki/drawText())
     * [getTextWidth()](https://github.com/tobyrush/music-inators/wiki/getTextWidth())
