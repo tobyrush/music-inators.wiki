@@ -1,6 +1,6 @@
 ### Syntax
 
-    this.drawText(x, y, textString, size, [align], [style], [color], [rotateAmount], [rotatePointX], [rotatePointY], [fontName], [width], [resizeText]);
+    this.drawText(x, y, textString, size, [align], [style], [color], [rotateAmount], [rotatePointX], [rotatePointY], [fontName], [width], [resizeText], [wrapText], [lineSpacing]);
 
 ### Parameters
 
@@ -30,6 +30,10 @@
 
 `resizeText` (boolean, optional) Whether or not text should be reduced in size to fit in the limit specified in `width`. This parameter is optional; if omitted, it defaults to `false`.
 
+`wrapText` (boolean, optional) Whether or not to wrap the text to multiple lines if necessary to fit within the width specified in `width`. If this parameter is `true`, the `resizeText` parameter will be ignored. This parameter is optional; if omitted, it defaults to `true`.
+
+`lineSpacing` (ph units, optional) The distance between multiple lines of text. This parameter is only used if `wrapText` is set to `true`. This parameter is optional; if omitted, it defaults to a value equal to 120% of `size`.
+
 ### Return value
 
 This function does not return a value.
@@ -44,6 +48,6 @@ As is standard for web typography, the text height given in `size` is actually t
 
 Text can be rotated by using the `rotateAmount`, `rotatePointX` and `rotatePointY` parameters. The `rotateAmount` parameter specifies the number of degrees the text should be rotated clockwise around the origin point or, if included, the point (`rotatePointX`,`rotatePointY`).
 
-If the `width` parameter is included, text is displayed so that it does not exceed the `width` value. If `resizeText` is `true`, this is done by reducing the font size; otherwise, the string is truncated and an ellipsis character is added to indicate the missing text.
+If the `width` parameter is included, text is displayed so that it does not exceed the `width` value. If `resizeText` is `true`, this is done by reducing the font size; if `wrapText` is `true`, this is done by wrapping the text to multiple lines; otherwise, the string is truncated and an ellipsis character is added to indicate the missing text.
 
 To determine the width of a text string before displaying it, use `getTextWidth()`.
