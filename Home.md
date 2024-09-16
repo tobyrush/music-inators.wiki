@@ -113,12 +113,19 @@ Music-inators is a JavaScript library that facilitates adding music-oriented int
     * [midiToNoteName()](https://github.com/tobyrush/music-inators/wiki/midiToNoteName())
     * [midiToNoteOctave()](https://github.com/tobyrush/music-inators/wiki/midiToNoteOctave())
     * [midiToStaffNote()](https://github.com/tobyrush/music-inators/wiki/midiToStaffNote())
+    * [noteToFreq()](https://github.com/tobyrush/music-inators/wiki/noteToFreq())
 ### Other
 * Power
     * [addPowerButton()](https://github.com/tobyrush/music-inators/wiki/addPowerButton())
     * [power()](https://github.com/tobyrush/music-inators/wiki/power())
     * [setPower()](https://github.com/tobyrush/music-inators/wiki/setPower())
     * [autoPowerOn](https://github.com/tobyrush/music-inators/wiki/autoPowerOn)
+* Theory
+    * [createNote()](https://github.com/tobyrush/music-inators/wiki/createNote())
+    * [createInterval()](https://github.com/tobyrush/music-inators/wiki/createInterval())
+    * [getNoteAtInterval()](https://github.com/tobyrush/music-inators/wiki/getNoteAtInterval())
+    * [getInterval()](https://github.com/tobyrush/music-inators/wiki/getInterval())
+    * [getNoteName()](https://github.com/tobyrush/music-inators/wiki/getNoteName())
 * Geometry
     * [getEventPosition()](https://github.com/tobyrush/music-inators/wiki/getEventPosition())
     * [isEventPositionInRect()](https://github.com/tobyrush/music-inators/wiki/isEventPositionInRect())
